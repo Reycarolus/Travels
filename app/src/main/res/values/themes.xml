@@ -1,0 +1,11 @@
+<!-- Fichero: app/src/main/res/values/themes.xml -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Travels" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Define el color principal que usará la app -->
+        <item name="colorPrimary">@color/dark_green</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+
+</resources>
+
